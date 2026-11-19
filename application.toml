@@ -1,0 +1,8 @@
+name = "My Application"
+
+[database]
+host = "localhost"
+port = "8888"
+name = "db_gue"
+username = "adalah_gue"
+password = "password_gue"

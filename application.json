@@ -1,0 +1,11 @@
+{
+    "name": "My Application",
+    "database" : {
+        "host": "localhost",
+        "port": "5432",
+        "name": "my_database",
+        "username": "user",
+        "password": "ada_deh"
+
+    }
+}
